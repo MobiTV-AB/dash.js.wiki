@@ -9,6 +9,7 @@ Issues
 5. Multiple regions are not supported. Right now it even crashes, since an array will be received in the parser
 6. The xml2json_henriko parser used is LGPL. Need to change to another one.
 7. Rendering region is not tied to video window
+8. ebu/dash.js is far behind dash-if/dash.js
 
 Ideas:
 
