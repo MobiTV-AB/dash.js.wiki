@@ -11,6 +11,8 @@ Issues
 7. Rendering region is not tied to video window
 
 Ideas:
-1. Use Cues for timing (avoids extra timer loop. Will work more closely to VTT). (Still not very frequent updates, though).
+
+1. Use Cues for timing (avoids extra timer loop. Should work more closely to VTT).
 2. Check video window size at rendering time and change font sizes
 3. Listen for callbacks for changes to video window size and re-render if needed. Use window resize (http://codepen.io/jondlm/pen/doijJ)
+4. Replace xml2json_henriko with xml2json
